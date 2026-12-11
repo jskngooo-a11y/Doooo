@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: aziz-signals
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 2 --threads 4 --timeout 30
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: OTCHARTS_API_KEY
+        sync: false
+      - key: DEFAULT_VENUE
+        value: quotex
+      - key: DEFAULT_TF
+        value: "60"
+      - key: CACHE_SECONDS
+        value: "35"
