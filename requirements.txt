@@ -1,3 +1,8 @@
-Flask==3.1.1
-gunicorn==23.0.0
-requests==2.32.4
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+playwright==1.49.1
+opencv-python-headless==4.10.0.84
+pillow==11.0.0
+imagehash==4.3.1
+numpy==1.26.4
